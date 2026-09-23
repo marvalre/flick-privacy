@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FLICK Privacidad</title>
+<meta name="description" content="Política de privacidad de FLICK, el puzzle de lanzar bloques y encadenar explosiones.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Figtree:wght@400;600;800&display=swap">
+<style>
+  :root{ color-scheme: dark; --ink:#110d22; --panel:#1b1633; --panel-2:#241d44; --text:#f7f4ff; --muted:#a39cc9; --gold:#ffc633; --mint:#22f4cb; --line:rgba(255,255,255,.1); }
+  body{ margin:0; background:var(--ink); color:var(--text); font-family:'Figtree',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif; font-size:16px; line-height:1.6; }
+  .wrap{ max-width:44rem; margin:0 auto; padding:48px 20px 80px; }
+  header{ display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:32px; }
+  .brand{ display:flex; align-items:center; gap:14px; }
+  .brand canvas{ width:170px; height:40px; }
+  .lang{ display:flex; gap:6px; background:var(--panel); padding:4px; border-radius:999px; }
+  .lang button{ border:0; background:transparent; color:var(--muted); font:800 13px 'Figtree',sans-serif; padding:8px 14px; border-radius:999px; cursor:pointer; }
+  .lang button[aria-pressed="true"]{ background:var(--gold); color:#3d2300; }
+  .lang button:focus-visible{ outline:2px solid var(--mint); outline-offset:2px; }
+  h1{ font-family:'Bungee',sans-serif; font-weight:400; font-size:clamp(26px,5vw,36px); line-height:1.15; margin:0 0 6px; text-wrap:balance; }
+  .date{ color:var(--muted); font-size:14px; margin:0 0 36px; }
+  h2{ font-family:'Bungee',sans-serif; font-weight:400; font-size:17px; margin:40px 0 12px; padding-top:20px; border-top:1px solid var(--line); text-wrap:balance; }
+  p{ margin:0 0 14px; max-width:65ch; }
+  ul{ margin:0 0 14px; padding-left:22px; max-width:65ch; }
+  li{ margin-bottom:6px; }
+  a{ color:var(--gold); }
+  .grid{ display:grid; grid-template-columns:1fr; gap:10px; margin:16px 0 20px; }
+  .card{ background:var(--panel); border-radius:16px; padding:16px 18px; box-shadow:0 4px 0 #0c0919; }
+  .card b{ display:block; font-weight:800; font-size:15px; margin-bottom:4px; }
+  .card span{ color:var(--muted); font-size:14px; }
+  .card.ok b{ color:var(--mint); } .card.ads b{ color:var(--gold); }
+  .contact{ background:var(--panel-2); border-radius:16px; padding:16px 18px; margin-top:20px; }
+  .contact code{ font-family:'Figtree',sans-serif; font-weight:800; background:rgba(255,198,51,.14); color:var(--gold); padding:2px 8px; border-radius:6px; user-select:all; }
+  [hidden]{ display:none !important; }
+  @media (min-width:640px){ .grid{ grid-template-columns:1fr 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><canvas id="logo" width="340" height="80" aria-label="FLICK" role="img"></canvas></div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button id="btn-es" aria-pressed="true" onclick="setLang('es')">Español</button>
+      <button id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <section id="es" lang="es">
+    <h1>Política de privacidad</h1>
+    <p class="date">Vigente desde el 23 de septiembre de 2026 · Aplica a la app FLICK para iPhone y iPad</p>
+
+    <p>FLICK es un juego de puzzle: lanzas bloques desde los bordes del tablero y encadenas explosiones. Se juega sin cuenta, sin registro y sin conexión. Esta página explica, en lenguaje llano, qué información toca la app y qué no.</p>
+
+    <div class="grid">
+      <div class="card ok"><b>No pedimos datos personales</b><span>Ni nombre, ni correo, ni contactos, ni ubicación, ni fotos. No hay formularios ni cuentas.</span></div>
+      <div class="card ok"><b>Tu progreso se queda en tu dispositivo</b><span>Récord, ajustes, skins, logros, racha y reto del día se guardan solo en tu iPhone o iPad. Si borras la app, se borran.</span></div>
+      <div class="card ads"><b>Los anuncios los sirve Google AdMob</b><span>Para mostrar anuncios, AdMob puede usar el identificador de publicidad de tu dispositivo. Tú decides si lo permites.</span></div>
+      <div class="card ok"><b>No vendemos información</b><span>No compartimos datos con nadie más que el proveedor de anuncios, y solo lo que ese proveedor necesita para funcionar.</span></div>
+    </div>
+
+    <h2>Qué guarda la app en tu dispositivo</h2>
+    <ul>
+      <li>Tu récord, tus estadísticas de juego y tus logros.</li>
+      <li>Tus ajustes: música, sonido, vibración, símbolos en los bloques, idioma y skin elegida.</li>
+      <li>La partida en curso (para que puedas continuarla), tu racha de días y si ya cumpliste el reto del día.</li>
+      <li>Si ya viste el tutorial y cuántas partidas has perdido (para decidir cuándo mostrar un anuncio).</li>
+    </ul>
+    <p>Nada de esto sale de tu dispositivo ni se asocia a tu identidad.</p>
+
+    <h2>Notificaciones</h2>
+    <p>Si lo permites, FLICK programa en tu propio dispositivo un recordatorio diario del reto del día. No usa servidores ni envía datos para ello. Puedes desactivarlo en Ajustes de iOS → Notificaciones.</p>
+
+    <h2>Anuncios</h2>
+    <p>FLICK es gratis y se sostiene con anuncios, servidos por Google AdMob. Hay dos tipos: un anuncio breve que aparece de vez en cuando al salir de los resultados de una partida, y un video opcional que puedes ver para rescatar una partida perdida.</p>
+    <p>Para elegir qué anuncio mostrar, AdMob puede recopilar el identificador de publicidad de tu dispositivo, información técnica (modelo, versión de iOS, idioma) y datos aproximados de uso de los anuncios. Justo antes del primer anuncio, iOS te preguntará si permites el seguimiento. Si dices que no, igual verás anuncios, pero no personalizados.</p>
+    <p>Si estás en el Espacio Económico Europeo, el Reino Unido, Suiza o en ciertos estados de EE. UU., antes de mostrarte ningún anuncio verás un mensaje de consentimiento de Google donde puedes aceptar, rechazar o elegir opciones. Puedes cambiar tu decisión cuando quieras desde Ajustes de la app → Privacidad de anuncios.</p>
+    <p>Cómo trata Google esa información: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. Puedes cambiar tu decisión sobre el seguimiento en Ajustes de iOS → Privacidad y seguridad → Rastreo.</p>
+
+    <h2>Menores</h2>
+    <p>FLICK es apto para todas las edades y no está dirigido específicamente a menores de 13 años. No recopilamos conscientemente datos de menores. Los anuncios se configuran para tratar el contenido como apto para todo público.</p>
+
+    <h2>Tus opciones</h2>
+    <ul>
+      <li>Borrar todo lo guardado: elimina la app.</li>
+      <li>Anuncios sin personalizar: rechaza el seguimiento cuando iOS lo pregunte, o desactívalo en Ajustes.</li>
+      <li>Dudas o solicitudes: escríbenos al contacto de abajo.</li>
+    </ul>
+
+    <h2>Cambios</h2>
+    <p>Si esta política cambia, actualizaremos la fecha de arriba y, si el cambio es relevante, lo avisaremos dentro de la app.</p>
+
+    <div class="contact"><b>Contacto</b><br>Responsable: M Visuals · Correo: <code>lockerreels@gmail.com</code></div>
+  </section>
+
+  <section id="en" lang="en" hidden>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective September 23, 2026 · Applies to the FLICK app for iPhone and iPad</p>
+
+    <p>FLICK is a puzzle game: you flick blocks in from the edges of the board and chain explosions. It works with no account, no sign-up and no connection. This page explains, in plain words, what information the app touches and what it doesn't.</p>
+
+    <div class="grid">
+      <div class="card ok"><b>We ask for no personal data</b><span>No name, email, contacts, location or photos. There are no forms and no accounts.</span></div>
+      <div class="card ok"><b>Your progress stays on your device</b><span>Best score, settings, skins, achievements, streak and the daily challenge are stored only on your iPhone or iPad. Delete the app and they're gone.</span></div>
+      <div class="card ads"><b>Ads are served by Google AdMob</b><span>To show ads, AdMob may use your device's advertising identifier. You decide whether to allow it.</span></div>
+      <div class="card ok"><b>We don't sell information</b><span>We share nothing with anyone except the ad provider, and only what that provider needs to work.</span></div>
+    </div>
+
+    <h2>What the app stores on your device</h2>
+    <ul>
+      <li>Your best score, your game stats and your achievements.</li>
+      <li>Your settings: music, sound, vibration, symbols on blocks, language and chosen skin.</li>
+      <li>The game in progress (so you can continue it), your daily streak and whether you finished today's challenge.</li>
+      <li>Whether you've seen the tutorial and how many games you've lost (used to decide when to show an ad).</li>
+    </ul>
+    <p>None of this leaves your device or is tied to your identity.</p>
+
+    <h2>Notifications</h2>
+    <p>If you allow it, FLICK schedules a daily challenge reminder on your own device. No servers are involved and no data is sent. You can turn it off in iOS Settings → Notifications.</p>
+
+    <h2>Ads</h2>
+    <p>FLICK is free and supported by ads served by Google AdMob. There are two kinds: a short ad shown now and then when you leave a game's results, and an optional video you can watch to rescue a lost game.</p>
+    <p>To pick which ad to show, AdMob may collect your device's advertising identifier, technical details (model, iOS version, language) and approximate ad-usage data. Right before the first ad, iOS will ask whether you allow tracking. If you say no, you'll still see ads, just not personalized ones.</p>
+    <p>If you are in the European Economic Area, the United Kingdom, Switzerland or certain US states, before any ad is shown you will see a Google consent message where you can accept, decline or manage options. You can change your choice any time from the app's Settings → Ad privacy.</p>
+    <p>How Google handles that information: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. You can change your tracking choice in iOS Settings → Privacy &amp; Security → Tracking.</p>
+
+    <h2>Children</h2>
+    <p>FLICK is suitable for all ages and is not specifically directed at children under 13. We do not knowingly collect data from children. Ads are configured to treat the content as suitable for a general audience.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Erase everything stored: delete the app.</li>
+      <li>Non-personalized ads: decline tracking when iOS asks, or turn it off in Settings.</li>
+      <li>Questions or requests: write to the contact below.</li>
+    </ul>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we'll update the date above and, if the change matters, let you know inside the app.</p>
+
+    <div class="contact"><b>Contact</b><br>Controller: M Visuals · Email: <code>lockerreels@gmail.com</code></div>
+  </section>
+</div>
+
+<script>
+  function setLang(l){
+    document.getElementById('es').hidden = l !== 'es';
+    document.getElementById('en').hidden = l !== 'en';
+    document.getElementById('btn-es').setAttribute('aria-pressed', String(l === 'es'));
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(l === 'en'));
+    document.documentElement.lang = l;
+    document.title = l === 'es' ? 'FLICK Privacidad' : 'FLICK Privacy';
+    try { localStorage.setItem('flick.privacy.lang', l); } catch (e){}
+  }
+  (function(){ let saved = null; try { saved = localStorage.getItem('flick.privacy.lang'); } catch (e){}
+    setLang(saved || ((navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en')); })();
+  // Logo del juego: cada letra en un bloque con volumen (mismos colores que el juego)
+  (function draw(){
+    const c = document.getElementById('logo'), g = c.getContext('2d'), cols = ['#ff4050','#ffbf2a','#199fff','#22f4cb','#7b22ee'];
+    const shade = (h, k) => '#' + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * (1 - k)).toString(16).padStart(2, '0')).join('');
+    const rr = (x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
+    g.clearRect(0, 0, 340, 80);
+    'FLICK'.split('').forEach((ch, i) => { const x = 4 + i * 66, s = 62;
+      g.fillStyle = shade(cols[i], .45); rr(x, 10, s, s - 4, 14); g.fill();
+      g.fillStyle = cols[i]; rr(x, 4, s, s - 8, 14); g.fill();
+      g.fillStyle = 'rgba(255,255,255,.3)'; rr(x + 7, 8, s - 14, 12, 6); g.fill();
+      g.font = '38px Bungee, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillStyle = shade(cols[i], .5); g.fillText(ch, x + s / 2, 38); g.fillStyle = '#fff'; g.fillText(ch, x + s / 2, 36); });
+    if (document.fonts && !draw.done){ draw.done = true; document.fonts.ready.then(draw); }
+  })();
+</script>
+</body>
+</html>
